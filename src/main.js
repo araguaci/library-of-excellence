@@ -94,7 +94,7 @@ class App {
         hero.className = 'hero-masterpiece';
         hero.innerHTML = `
             <div class="hero-image-container">
-                <img src="./src/assets/library_excellence_hero.png" alt="Library of Excellence" class="hero-visual">
+                <img src="/assets/library_excellence_hero.png" alt="Library of Excellence" class="hero-visual">
                 <div class="hero-overlay"></div>
             </div>
             <div class="container hero-content">
@@ -143,7 +143,7 @@ class App {
             card.innerHTML = `
                 <a href="#video/${video.id}" class="card-link-wrapper">
                     <div class="card-visual-container">
-                        <img src="./src/assets/cat_${video.category.toLowerCase()}.png" alt="${video.category}" class="card-visual">
+                        <img src="/assets/cat_${video.category.toLowerCase()}.png" alt="${video.category}" class="card-visual">
                         <div class="card-visual-overlay"></div>
                     </div>
                 </a>

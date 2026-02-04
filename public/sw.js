@@ -4,7 +4,14 @@ const ASSETS_TO_CACHE = [
   '/index.html',
   '/src/main.js',
   '/src/styles/theme.css',
-  '/public/manifest.webmanifest'
+  '/manifest.webmanifest',
+  '/assets/library_excellence_hero.png',
+  '/assets/cat_wisdom.png',
+  '/assets/cat_success.png',
+  '/assets/cat_leadership.png',
+  '/assets/cat_intellectual.png',
+  '/assets/cat_mindset.png',
+  '/assets/cat_creativity.png'
 ];
 
 self.addEventListener('install', (event) => {
