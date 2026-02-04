@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --bg-primary: #050505;
+    --bg-card: rgba(15, 15, 15, 0.6);
+    --bg-accent: #0a0a0a;
+    --accent-orange: #ff6b35;
+    --accent-cyan: #00d9ff;
+    --accent-green: #10b981;
+    --text-primary: #ffffff;
+    --text-muted: #a0a0a0;
+    --text-dim: #505050;
+    --glass-blur: blur(16px);
+    --border: rgba(255, 255, 255, 0.08);
+    --gradient-cyber: linear-gradient(135deg, var(--accent-cyan), var(--accent-green));
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Bricolage Grotesque', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+code, .mono {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Glassmorphism Ultra */
+.glass {
+    background: var(--bg-card);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border);
+}
+
+/* Hero Masterpiece */
+.hero-masterpiece {
+    position: relative;
+    padding: 12rem 0 6rem;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero-image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero-visual {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+    filter: saturate(0.8) contrast(1.1);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent, var(--bg-primary) 80%);
+}
+
+.title-gradient {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+    background: linear-gradient(to bottom, #fff, #888);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 2rem;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    font-weight: 300;
+}
+
+.validation-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 107, 53, 0.15);
+    border: 1px solid var(--accent-orange);
+    color: var(--accent-orange);
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    animation: pulse-orange 2s infinite;
+}
+
+@keyframes pulse-orange {
+    0% { box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 107, 53, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 107, 53, 0); }
+}
+
+/* Growth Progress */
+.progress-tracker {
+    max-width: 400px;
+    margin: 0 auto 4rem;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    color: var(--accent-cyan);
+}
+
+.progress-bar {
+    height: 6px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--gradient-cyber);
+    transition: width 0.6s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 2.5rem;
+    padding-bottom: 8rem;
+}
+
+.video-card {
+    border-radius: 2rem;
+    transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.video-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(0, 217, 255, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.video-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    border-color: rgba(255,255,255,0.2);
+    box-shadow: 0 40px 80px -20px rgba(0,0,0,0.8);
+}
+
+.video-card:hover::before {
+    opacity: 1;
+}
+
+.video-card.completed {
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+.video-card.completed h2 {
+    color: var(--accent-green);
+    text-decoration: line-through opacity(0.5);
+}
+
+.complete-toggle {
+    background: transparent;
+    border: none;
+    color: var(--text-dim);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.complete-toggle:hover {
+    color: var(--accent-cyan);
+    transform: scale(1.2);
+}
+
+/* Card Interactivity */
+.video-card {
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-link-wrapper {
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+.complete-toggle.floating {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 10;
+    background: rgba(0,0,0,0.4);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card-footer.centered {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+}
+
+.watch-link {
+    text-decoration: none;
+    color: var(--accent-cyan);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.video-card:hover .watch-link {
+    color: var(--text-primary);
+    text-shadow: 0 0 8px var(--accent-cyan);
+}
+/* Card Visuals */
+.card-visual-container {
+    position: relative;
+    width: 100%;
+    height: 280px; /* Increased from 200px */
+    overflow: hidden;
+}
+
+.card-visual {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.video-card:hover .card-visual {
+    transform: scale(1.1);
+}
+
+.card-visual-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, var(--bg-card));
+}
+
+.card-header {
+    padding: 2.5rem;
+}
+
+.category-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    border: 1px solid rgba(0, 217, 255, 0.3);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+/* Lang button adjustment */
+.lang-switcher {
+    position: fixed;
+    top: 2rem;
+    right: 2rem;
+    display: flex;
+    gap: 0.75rem;
+    z-index: 9999; /* Ensure it's on top of everything */
+    padding: 0.5rem;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.lang-btn {
+    font-family: 'JetBrains Mono', monospace;
+    background: transparent;
+    color: var(--text-muted);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.2, 1, 0.3, 1);
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.6rem;
+}
+
+.lang-btn:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.lang-btn.active {
+    color: var(--accent-cyan);
+    background: rgba(0, 217, 255, 0.1);
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+}
+
+/* Footer branded */
+.footer-branded {
+    padding: 8rem 0;
+    background: var(--bg-accent);
+    border-top: 1px solid var(--border);
+}
+
+.artesdosul-link {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent-orange);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: 0.3s;
+}
+
+.artesdosul-link:hover {
+    letter-spacing: 0.1em;
+    text-shadow: 0 0 10px var(--accent-orange);
+}
+
+/* Detail view tweaks */
+.detail-view {
+    padding: 6rem 0; /* Reduced top padding to bring content up */
+}
+
+.detail-view .container {
+    max-width: 1400px; /* Wider container for larger video */
+}
+
+.video-player {
+    width: 100%;
+    aspect-ratio: 16/9;
+    min-height: 600px; /* Force a more substantial height */
+    background: #000;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 40px 100px -20px rgba(0,0,0,0.9);
+    margin-bottom: 4rem;
+    border: 1px solid var(--border);
+}
+
+.study-guide .glass {
+    border-radius: 3rem;
+    padding: 4rem !important;
+}
