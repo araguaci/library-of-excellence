@@ -1,0 +1,128 @@
+[
+  {
+    "id": "hamming-research",
+    "title": "You and Your Research",
+    "description": "Richard Hamming sobre como fazer um trabalho significativo.",
+    "category": "Wisdom",
+    "tags": [
+      "Problema Importante",
+      "Estilo de Pensamento",
+      "Coragem"
+    ],
+    "connection_hooks": [
+      "Excelência como hábito",
+      "Sorte preparada"
+    ],
+    "hamming_impact_score": 10,
+    "long_description": "Uma análise profunda sobre por que alguns cientistas fazem contribuições significativas enquanto outros são esquecidos[cite: 2, 3]. Hamming argumenta que o sucesso não é apenas sorte, mas o resultado de trabalhar em problemas importantes com um estilo de pensamento rigoroso, coragem para atacar dificuldades e a disciplina de reservar tempo para 'grandes pensamentos'[cite: 7, 26, 51, 60].",
+    "youtube_url": "https://www.youtube.com/watch?v=a1zDuOPkMSw"
+  },
+  {
+    "id": "jobs-stanford-2005",
+    "title": "Stanford Commencement Address",
+    "description": "Steve Jobs sobre ligar os pontos, amor, perda e a morte.",
+    "category": "Success",
+    "tags": [
+      "Connect the Dots",
+      "Intuição",
+      "Memento Mori"
+    ],
+    "connection_hooks": [
+      "Sorte preparada",
+      "Visão de longo prazo"
+    ],
+    "hamming_impact_score": 9,
+    "long_description": "Steve Jobs detalha como a curiosidade e a intuição são bússolas mais fiáveis que o planeamento linear, enfatizando que os pontos só se conectam em retrospetiva[cite: 215, 222]. Apresenta a morte como a ferramenta definitiva para a clareza, eliminando o medo do fracasso e focando no que é verdadeiramente importante[cite: 230, 231]. A excelência surge da união entre artes liberais e tecnologia[cite: 213].",
+    "youtube_url": "https://www.youtube.com/watch?v=Hd_ptbiPoXM"
+  },
+  {
+    "id": "lynch-meditation",
+    "title": "Meditation, Creativity, Peace",
+    "description": "David Lynch explora a pesca de ideias e a consciência pura.",
+    "category": "Creativity",
+    "tags": [
+      "Consciência",
+      "Pesca de Ideias",
+      "Paz Dinâmica"
+    ],
+    "connection_hooks": [
+      "Atenção plena",
+      "Fluxo criativo"
+    ],
+    "hamming_impact_score": 8,
+    "long_description": "David Lynch descreve o processo criativo como o ato de pescar ideias num oceano profundo de consciência[cite: 85, 86]. Através da Meditação Transcendental, é possível expandir o contentor da consciência, permitindo capturar ideias mais vibrantes e remover a negatividade (o 'ruído') que bloqueia o fluxo criativo e a felicidade no trabalho[cite: 96, 104, 110].",
+    "youtube_url": "https://www.youtube.com/watch?v=BH4qD5Fzyjk"
+  },
+  {
+    "id": "foster-wallace-water",
+    "title": "This Is Water",
+    "description": "David Foster Wallace sobre a consciência na vida quotidiana.",
+    "category": "Wisdom",
+    "tags": [
+      "Escolha Consciente",
+      "Verdade Capital",
+      "Awareness"
+    ],
+    "connection_hooks": [
+      "Atenção plena",
+      "Fuga do automático"
+    ],
+    "hamming_impact_score": 10,
+    "long_description": "Uma reflexão sobre como a verdadeira liberdade educacional consiste em escolher conscientemente no que pensar[cite: 169, 187]. Wallace argumenta que a configuração padrão humana é o egocentrismo, e a verdadeira educação é o trabalho de uma vida para permanecer consciente e vivo no mundo adulto, encontrando significado no que parece mundano[cite: 165, 171, 194].",
+    "youtube_url": "https://www.youtube.com/watch?v=DCbGM4mqEVw"
+  },
+  {
+    "id": "feynman-imagine",
+    "title": "Fun to Imagine",
+    "description": "Richard Feynman explica o prazer de descobrir como o mundo funciona.",
+    "category": "Intellectual",
+    "tags": [
+      "Método Feynman",
+      "Curiosidade",
+      "Segunda Natureza"
+    ],
+    "connection_hooks": [
+      "Imaginação científica",
+      "Clareza"
+    ],
+    "hamming_impact_score": 9,
+    "long_description": "Feynman demonstra que o domínio de um assunto vem da capacidade de visualizá-lo de forma simples e familiar. A ciência é apresentada como um exercício de imaginação, onde o jiggling dos átomos explica fenômenos como o calor e o fogo, transformando o desconhecido numa 'segunda natureza' através do estudo das propriedades fundamentais.",
+    "youtube_url": "https://www.youtube.com/watch?v=P1ww1IXRfTA"
+  },
+  {
+    "id": "gupta-truth",
+    "title": "Kapil Gupta: Conquering the Mind",
+    "description": "Discussão sobre a verdade, sociedade e a liberdade da mente.",
+    "category": "Mindset",
+    "tags": [
+      "Verdade Direta",
+      "Obsessão",
+      "Antifrágil"
+    ],
+    "connection_hooks": [
+      "Fim das prescrições",
+      "Visão clara"
+    ],
+    "hamming_impact_score": 9,
+    "long_description": "Kapil Gupta argumenta que o alto desempenho não vem de seguir 'receitas' sociais, mas de um desejo desenfreado pela verdade. A obsessão é identificada como o único traço comum entre indivíduos excecionais. O objetivo não é adaptar-se ao mundo, mas 'ver através' dele e das armadilhas criadas pela mente humana.",
+    "youtube_url": "https://www.youtube.com/watch?v=YJsG1pg-aUo"
+  },
+  {
+    "id": "jordan-confidence",
+    "title": "The Mind of Michael Jordan",
+    "description": "Insights sobre a mentalidade e confiança de um campeão.",
+    "category": "Mindset",
+    "tags": [
+      "Confiança",
+      "Ilusão do Medo",
+      "Competição"
+    ],
+    "connection_hooks": [
+      "Coragem",
+      "Foco no presente"
+    ],
+    "hamming_impact_score": 8,
+    "long_description": "Michael Jordan discute como o medo é apenas uma ilusão e como a confiança total nas habilidades elimina a ansiedade. Ele enfatiza que o trabalho árduo e a atitude correta precedem o sucesso, e que o verdadeiro desafio é a batalha constante consigo mesmo para manter o nível de exigência no topo.",
+    "youtube_url": "https://www.youtube.com/watch?v=NauAxHkqAyA"
+  }
+]
