@@ -138,12 +138,15 @@ class App {
         filteredVideos.forEach(video => {
             const translatedCategory = this.t.ui.filters[video.category.toLowerCase()] || video.category;
             const isCompleted = this.completedVideos.includes(video.id);
+            const videoId = this.extractVideoId(video.youtube_url);
+            const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
             const card = document.createElement('div');
             card.className = `video-card glass ${isCompleted ? 'completed' : ''}`;
             card.innerHTML = `
                 <a href="#video/${video.id}" class="card-link-wrapper">
                     <div class="card-visual-container">
-                        <img src="/assets/cat_${video.category.toLowerCase()}.png" alt="${video.category}" class="card-visual">
+                        <img src="${thumbnailUrl}" alt="${video.title}" class="card-visual" 
+                             onerror="this.onerror=null; this.src='/assets/cat_${video.category.toLowerCase()}.png'">
                         <div class="card-visual-overlay"></div>
                     </div>
                 </a>

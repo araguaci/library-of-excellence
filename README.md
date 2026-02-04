@@ -60,6 +60,43 @@ The project follows the latest **Antigravity Native PWA** standards for 2025/202
    pnpm build
    ```
 
+### Sources
+
+```
+https://www.youtube.com/watch?v=a1zDuOPkMSw
+https://www.youtube.com/watch?v=0EyRjS0PmYk
+https://www.youtube.com/watch?v=zbeI9P_1Ems
+https://www.youtube.com/watch?v=7Xsl-pJqycs
+https://www.youtube.com/watch?v=YlCZX9mdIW0
+https://www.youtube.com/watch?v=SjP5uEofE9c
+https://www.youtube.com/watch?v=Y6bbMQXQ18M
+https://www.youtube.com/watch?v=pqzO6G6SreU
+https://www.youtube.com/watch?v=E_P-u8R-N34
+https://www.youtube.com/watch?v=VHkwt6yxVWk
+https://www.youtube.com/watch?v=BH4qD5Fzyjk
+https://www.youtube.com/watch?v=9fvETktnaRw
+https://www.youtube.com/watch?v=f-B6_3r_LTo
+https://www.youtube.com/watch?v=3jD4mshbX1M
+https://www.youtube.com/watch?v=9X68dm92Hno
+https://www.youtube.com/watch?v=891MOyYBadY
+https://www.youtube.com/watch?v=HmlX3fLqrEc
+https://www.youtube.com/watch?v=MnrJzXM7a6o
+https://www.youtube.com/watch?v=uC9iK3I-QOQ
+https://www.youtube.com/watch?v=DCbGM4mqEVw
+https://www.youtube.com/watch?v=VTbiFqqlN_g
+https://www.youtube.com/watch?v=37G0JmU6NwM
+https://www.youtube.com/watch?v=NauAxHkqAyA
+https://www.youtube.com/watch?v=0_u6L-m_xLU
+https://www.youtube.com/watch?v=FUHM3J-z0Vw
+https://www.youtube.com/watch?v=YJsG1pg-aUo
+https://www.youtube.com/watch?v=P1ww1IXRfTA
+https://www.youtube.com/watch?v=n-W2mB7qF_Q
+https://www.youtube.com/watch?v=Hd_ptbiPoXM
+https://www.youtube.com/watch?v=AtishJoygobin8678
+https://www.youtube.com/watch?v=d9ryPC8bxqE
+
+```
+
 ---
 
 *Built with ❤️ by Antigravity*
